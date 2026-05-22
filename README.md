@@ -1,160 +1,132 @@
-<h1 align="center">Hi 👋, I'm Niraunjana Gayathri G R</h1>
+<h1 align="center">Hi 👋, I'm Niraunjana Gayathri</h1>
 
-<h3 align="center">
-🚀 AI & Data Science Student | Machine Learning Enthusiast |
-Turning Data into Insights and Intelligent Solutions
-</h3>
+<h3 align="center">🚀 AI & Data Science Student | Machine Learning Enthusiast</h3>
 
 <p align="center">
-  <a href="https://github.com/niraunjana">GitHub</a> •
-  <a href="https://www.linkedin.com/in/niraunjanagayathri/">LinkedIn</a> •
-  <a href="https://leetcode.com/u/NiraunjanaGayathri/">LeetCode</a>
+Turning Data into Insights and Intelligent Solutions
 </p>
 
 ---
 
-## 👩‍💻 About Me
+## 🌟 About Me
 
-🎓 B.Tech in Artificial Intelligence & Data Science
+🎓 B.Tech Artificial Intelligence & Data Science Student
 
-📍 Chennai, India
+💡 Passionate about AI, Machine Learning, Data Analytics, NLP, and Generative AI
 
-💡 Passionate about Machine Learning, Data Analytics, NLP, RAG Systems, and Generative AI
+🚀 Experienced in building RAG-powered applications and intelligent analytics systems
 
-📊 Aspiring Data Analyst & AI Engineer
+☁️ AWS Certified Cloud Practitioner
 
-🌱 Currently exploring Agentic AI, LLMs, Advanced RAG Architectures, and Cloud Technologies
+📚 Exploring Agentic AI, LLMs, LangChain, and Advanced RAG Architectures
 
-🎯 Goal: Build intelligent systems that solve real-world problems and create meaningful impact
+🎯 Aspiring Data Analyst & AI Engineer
 
 ---
 
-## 🛠️ Tech Stack
+## 🔥 Tech Stack
 
 ### Programming Languages
-- Java
-- Python
-- SQL
 
-### AI / Machine Learning
-- TensorFlow
-- PyTorch
-- Scikit-Learn
-- Pandas
-- NumPy
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 
-### Generative AI & NLP
-- RAG
-- LlamaIndex
-- ChromaDB
-- NLP
-- Large Language Models (LLMs)
+### AI & Machine Learning
+
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+
+### Generative AI
+
+![RAG](https://img.shields.io/badge/RAG-Generative_AI-blue?style=for-the-badge)
+![LlamaIndex](https://img.shields.io/badge/LlamaIndex-AI-green?style=for-the-badge)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-VectorDB-purple?style=for-the-badge)
 
 ### Frameworks & Tools
-- Flask
-- Streamlit
-- Git & GitHub
 
-### Databases
-- MySQL
-- SQL Databases
+![Flask](https://img.shields.io/badge/Flask-black?style=for-the-badge&logo=flask)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
 
 ---
 
 ## 🚀 Featured Projects
 
 ### ⚖️ Justice Bot
-**Sep 2024 – Nov 2024**
 
-A RAG-based AI chatbot developed to streamline legal information access for the Justice Department.
+AI-powered virtual legal assistant using RAG and LLMs to simplify legal information access and judicial services.
 
-✨ Key Features:
-- Real-time legal guidance
-- Retrieval-Augmented Generation (RAG)
-- Support for 10+ judicial services
-- Improved accessibility to legal information
-
-**Tech Stack:** Python, Flask, RAG, NLP, Front-End Technologies
+**Tech Stack:** Python, Flask, RAG, NLP
 
 ---
 
 ### 📄 DocInsight
-**Nov 2025 – Dec 2025**
 
-An AI-powered document analysis platform designed to extract insights and summarize large documents efficiently.
+AI-powered document intelligence platform for summarization, information extraction, and decision support.
 
-✨ Key Features:
-- Intelligent document summarization
-- Insight extraction
-- NLP-powered analysis
-- Faster decision-making support
-
-**Tech Stack:** Python, NLP, Machine Learning, Streamlit, Flask
+**Tech Stack:** Python, NLP, Machine Learning, Streamlit
 
 ---
 
-### 📈 AutoAnalyst AI
-**Jan 2026 – Mar 2026**
+### 📊 AutoAnalyst AI
 
-An AI-powered analytics platform that automates data understanding, anomaly detection, and insight generation.
+Automated analytics platform for anomaly detection, data understanding, and explainable insights generation.
 
-✨ Key Features:
-- Automated analytics
-- Explainable AI
-- Domain-aware reasoning
-- RAG-powered knowledge retrieval
-
-**Tech Stack:** Python, Machine Learning, NLP, LlamaIndex, ChromaDB, SQL, Streamlit
+**Tech Stack:** Python, RAG, LlamaIndex, ChromaDB, SQL
 
 ---
 
-## 🏆 Achievements & Certifications
+## 🏆 Achievements
 
-🏅 AWS Certified Cloud Practitioner
+🥈 NPTEL Elite Silver Certificate (83%) – Introduction to IoT
 
-🏅 NPTEL Elite Silver Certificate (83%) – Introduction to IoT
+🏅 Top 30 – IIT Madras Shaastra AI/ML Challenge
 
-🏅 Top 30 Leaderboard Rank – IIT Madras Shaastra AI/ML Challenge
+☁️ AWS Certified Cloud Practitioner
 
-🏅 Completed Multiple Generative AI, LangChain, LlamaIndex & RAG Courses
+📚 Multiple Certifications in LangChain, LlamaIndex, RAG & Generative AI
 
 ---
 
-## 🎖️ Leadership & Volunteering
+## 🎖️ Leadership
 
-### 🧩 Math Club Coordinator
-Organized academic and puzzle-based events promoting analytical thinking and teamwork.
+🧩 Math Club Coordinator
 
-### 🎪 Infrastructure Team Lead – Drestien'24
-Managed logistics and infrastructure for 50+ events and workshops serving 800+ participants.
+🎪 Infrastructure Team Lead – Drestien'24
 
-### 🤝 NSS Student Volunteer
-Actively contributed to community service and social impact initiatives.
+🤝 NSS Student Volunteer
 
 ---
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=niraunjana&show_icons=true&theme=tokyonight" />
-</p>
+![](https://github-readme-stats.vercel.app/api?username=niraunjana&show_icons=true&theme=tokyonight)
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=niraunjana&theme=tokyonight" />
-</p>
+![](https://github-readme-streak-stats.herokuapp.com/?user=niraunjana&theme=tokyonight)
+
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=niraunjana&layout=compact&theme=tokyonight)
 
 ---
 
-## 📫 Connect With Me
+## 🚀 LeetCode
 
-📧 Open to collaborations in AI, Data Science, Machine Learning, NLP, and Analytics.
-
-🔗 LinkedIn: https://www.linkedin.com/in/niraunjanagayathri/
-
-💻 GitHub: https://github.com/niraunjana
-
-🧩 LeetCode: https://leetcode.com/u/NiraunjanaGayathri/
+[![LeetCode Stats](https://leetcard.jacoblin.cool/NiraunjanaGayathri?theme=dark&font=Karma)](https://leetcode.com/u/NiraunjanaGayathri/)
 
 ---
 
-⭐ "Transforming Data into Decisions and Ideas into Intelligent Solutions."
+## 📬 Connect With Me
+
+💼 LinkedIn:
+www.linkedin.com/in/niraunjanagayathri
+
+💻 GitHub:
+github.com/niraunjana
+
+🧩 LeetCode:
+leetcode.com/u/NiraunjanaGayathri
+
+---
+
+⭐ Building intelligent systems that transform data into meaningful decisions.
